@@ -1,12 +1,12 @@
-class Base:
+class Root:
     id: int = 0
 
 
-class User(Base):
+class User(Root):
     name: str = ""
 
 
-class Task(Base):
+class Task(Root):
     def __init__(self, owner: User, title: str):
         self.owner: User = owner
         self.title = title
